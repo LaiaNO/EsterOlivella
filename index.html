@@ -1,8 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ca">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta
+      name="description"
+      content="Ester Olivella Capellades, psicoanalista d'infància i adolescència."
+    />
+    <meta property="og:title" content="Ester Olivella Capellades" />
+    <meta
+      property="og:description"
+      content="Psicoanalista d'infància i adolescència."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ca_ES" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ester Olivella Capellades</title>
     <link rel="stylesheet" href="/style.css" />
@@ -17,16 +27,20 @@
         >
           <div class="flex lg:flex-1">
             <a href="#" class="-m-1.5 p-1.5">
-              <span class="sr-only">Ester Olivella Capellades</span>
-              <img class="h-8 w-auto" src="" alt="" />
+              <span class="text-sm font-semibold leading-6 text-gray-900"
+                >Ester Olivella Capellades</span
+              >
             </a>
           </div>
           <div class="flex lg:hidden">
             <button
               type="button"
+              id="menu-open"
+              aria-controls="mobile-menu"
+              aria-expanded="false"
               class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-700"
             >
-              <span class="sr-only">Open main menu</span>
+              <span class="sr-only">Obre el menú</span>
               <svg
                 class="h-6 w-6"
                 fill="none"
@@ -53,32 +67,35 @@
             <a href="#" class="text-sm font-semibold leading-6 text-gray-900"
               >Articles</a
             >
-            <a href="#" class="text-sm font-semibold leading-6 text-gray-900"
+            <a href="mailto:esterolivellacapellades@gmail.com" class="text-sm font-semibold leading-6 text-gray-900"
               >Contacte</a
             >
           </div>
         </nav>
         <!-- Mobile menu, show/hide based on menu open state. -->
-        <div class="lg:hidden" role="dialog" aria-modal="true">
+        <div
+          id="mobile-menu"
+          class="hidden lg:hidden"
+          role="dialog"
+          aria-modal="true"
+        >
           <!-- Background backdrop, show/hide based on slide-over state. -->
-          <div class="fixed inset-0 z-50"></div>
+          <div class="fixed inset-0 z-50" data-menu-close></div>
           <div
             class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white px-6 py-6 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10"
           >
             <div class="flex items-center justify-between">
               <a href="#" class="-m-1.5 p-1.5">
-                <span class="sr-only">Ester Olivella Capellades</span>
-                <img
-                  class="h-8 w-auto"
-                  src="https://tailwindui.com/img/logos/mark.svg?color=indigo&shade=600"
-                  alt=""
-                />
+                <span class="text-sm font-semibold leading-6 text-gray-900"
+                  >Ester Olivella Capellades</span
+                >
               </a>
               <button
                 type="button"
+                id="menu-close"
                 class="-m-2.5 rounded-md p-2.5 text-gray-700"
               >
-                <span class="sr-only">Close menu</span>
+                <span class="sr-only">Tanca el menú</span>
                 <svg
                   class="h-6 w-6"
                   fill="none"
@@ -114,11 +131,10 @@
                     >Articles</a
                   >
                   <a
-                    href="#"
+                    href="mailto:esterolivellacapellades@gmail.com"
                     class="-mx-3 block rounded-lg px-3 py-2 text-base font-semibold leading-7 text-gray-900 hover:bg-gray-50"
                     >Contacte</a
                   >
-                  <!-- BUTTON -->
                 </div>
               </div>
             </div>
@@ -160,8 +176,7 @@
             <div
               class="relative rounded-full px-3 py-1 text-sm leading-6 text-gray-600 ring-1 ring-gray-900/10 hover:ring-gray-900/20"
             >
-              Aquesta pàgina web està sent editada - This web is under
-              construction.
+              Aquesta pàgina web està en construcció.
             </div>
           </div>
           <div class="text-center">
@@ -171,25 +186,29 @@
               Ester Olivella Capellades
             </h1>
             <p class="mt-6 text-lg leading-8 text-gray-600">
-              Psicoanalista de infacia i adolescencia.
+              Psicoanalista d'infància i adolescència.
             </p>
-            <svg
-              class="w-6 h-6 text-gray-800 dark:text-white"
-              aria-hidden="true"
-              xmlns="http://www.w3.org/2000/svg"
-              fill="none"
-              viewBox="0 0 20 16"
+            <a
+              href="mailto:esterolivellacapellades@gmail.com"
+              class="mt-10 inline-flex items-center gap-x-2 text-gray-800 hover:text-gray-600"
             >
-              <path
-                stroke="currentColor"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                stroke-width="2"
-                d="m19 2-8.4 7.05a1 1 0 0 1-1.2 0L1 2m18 0a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1m18 0v12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V2"
-              />
-            </svg>
-            <p>esterolivellacapellades@gmail.com</p>
-            <div class="mt-10 flex items-center justify-center gap-x-6"></div>
+              <svg
+                class="h-5 w-5"
+                aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 20 16"
+              >
+                <path
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="m19 2-8.4 7.05a1 1 0 0 1-1.2 0L1 2m18 0a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1m18 0v12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V2"
+                />
+              </svg>
+              esterolivellacapellades@gmail.com
+            </a>
           </div>
         </div>
         <div
